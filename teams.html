@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Oats Robotics</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+		<!-- custom css -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/custom.css">
+		<!-- fonts -->
+		<link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+		<!-- FontAwesome -->
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+		<link rel="icon" href="img/fevicon.png" type="image" sizes="16x16">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+		
+		<style>
+
+
+#myImg {
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#myImg:hover {opacity: 0.7;}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+}
+
+/* Modal Content (image) */
+.modal-content {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+}
+
+/* Caption of Modal Image */
+#caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+  height: 150px;
+}
+
+/* Add Animation */
+.modal-content, #caption {  
+  -webkit-animation-name: zoom;
+  -webkit-animation-duration: 0.6s;
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@-webkit-keyframes zoom {
+  from {-webkit-transform:scale(0)} 
+  to {-webkit-transform:scale(1)}
+}
+
+@keyframes zoom {
+  from {transform:scale(0)} 
+  to {transform:scale(1)}
+}
+
+/* The Close Button */
+.close {
+  position: absolute;
+  top: 75px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.close:hover,
+.close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* 100% Image Width on Smaller Screens */
+@media only screen and (max-width: 700px){
+  .modal-content {
+    width: 100%;
+  }
+}
+.intro .modal{
+display:block!important;
+}
+</style> 
+		
+	</head>
+	<body>
+		<div class="toolpage banner">
+			<div class="container">
+				<header class="header">
+                    <div class="mobile_view">
+                        <div class="logo"><a href="index.html">Oats Robotics</a></div>
+                        <div class="hamburger">
+                            <div class="bar1"></div>
+                            <div class="bar2"></div>
+                            <div class="bar3"></div>
+                        </div>
+                    </div>
+                    <div class="navigation">
+                        <nav>
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="games.html">The Game</a></li>
+                                <li><a href="members.html">Members</a></li>
+                                <li><a class="active" href="teams.html">Teams</a></li>
+                                <!-- <li><a href="#">Links</a></li> -->
+                                <li><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=WSHXN83F6LJZ8&amp;source=url">Donate</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    
+                </header>
+				<div class="tool-banner-content">
+					<h4 class="main_heading">Teams</h4>
+				</div>
+				<div class="time-season">
+					<h4>2018-2019 SEASON: TURNING POINT</h4>
+				</div>
+				<div class="team-data-section">
+					<div class="row">
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img src="img/group.jpg" alt="image1">
+								</div>
+								<h4 class="image-head">2941A</h4>
+								<h5 class="image-content">Cory Dyer</br>
+									Pk Wadsworth</br>
+									Daniel Lee</br>
+									Alice Caldeira
+								</h5>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img src="img/group.jpg" alt="image1">
+								</div>
+								<h4 class="image-head">2941B</h4>
+								<h5 class="image-content">Harry Parkes</br>
+									Liam Venman</br>
+									Braedyn Denny
+								</h5>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img src="img/2941C.jpg" alt="image1">
+								</div>
+								<h4 class="image-head">2941C</h4>
+								<h5 class="image-content">Tim Hauck</br>
+									Jakob Neas</br>
+									Pacey Landon</br>
+									Casey Flood
+								</h5>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img src="img/group.jpg" alt="image1"  id="myImg5">
+								</div>
+								<h4 class="image-head">2941D</h4>
+								<h5 class="image-content">Sid Gurung</br>
+									David Browett</br>
+									Dylan Kemp-Green</br>
+									Pedro Rosa Juliani
+								</h5>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img src="img/2941X(1).jpg" alt="image1"  id="myImg4">
+								</div>
+								<h4 class="image-head">2941X</h4>
+								<h5 class="image-content">Erick Gilbert</br>
+									Cody</br>
+									Dominik Thwaites</br>
+									Aria Smart
+								</h5>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="time-season">
+					<h4>2017-2018 SEASON: IN THE ZONE</h4>
+				</div>
+				<div class="team-data-section gap-149">
+					<div class="row">
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img class="image-source" src="img/2941A.jpg" alt="image1"  id="myImg3">
+									</div>
+								<h4 class="image-head">2941A</h4>
+								<h5 class="image-content">Cory Dyer</br>
+									Alice Caldeira</br>
+									PK Wadsworth
+								</h5>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img  class="image-source" src="img/2941B.jpg" alt="image1"  id="myImg2">
+								</div>
+								<h4 class="image-head">2941B</h4>
+								<h5 class="image-content">Tim Hauck</br>
+									Jakob Neas</br>
+									Aria Smart</br>
+									John Austin</br>
+									Leo
+								</h5>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img  class="image-source" src="img/2941G.jpg" alt="image1"  id="myImg1">
+								</div>
+								<h4 class="image-head">2941G</h4>
+								<h5 class="image-content">Pacey Landon</br>
+									Luka Matic</br>
+									Liam Goldingham
+								</h5>
+								
+							</div>
+						</div>
+						<div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img class="image-source" src="img/2941X.jpg" alt="image1" id="myImg0">
+								</div>
+								<h4 class="image-head">2941X</h4>
+								<h5 class="image-content">Harry Parkes</br>
+									Casey Flood</br>
+									Dylan Kemp-Green</br>
+									Braedyn Denny
+								</h5>
+							</div>
+						</div>
+						
+						<div id="myModal" class="modal">
+							<span id="myClose" class="close">&times;</span>
+							<img class="modal-content" id ="myModelImage">
+							<div id="caption"></div>
+						</div>
+						
+						<!-- <div class="col-md-4">
+							<div class="team-img-data">
+								<div class="team-bio">
+									<img src="img/team5.jpg" alt="image1">
+								</div>
+								<h4 class="image-head">2941B</h4>
+								<h5 class="image-content">Cory Dyer</br>
+									Pk Wadsworth</br>
+									Daniel Lee</br>
+									Alice Caldeira
+								</h5>
+							</div>
+						</div> -->
+					</div>
+				</div>
+			</div>
+		</div>
+		
+		<section>
+			<div class="banner-section1 gap-100">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-6">
+							<div class="ques_sec">
+								<h4>Any question? Reach out to us and we’ll get back to you shortly.</h4>
+								<p><i class="fas fa-phone"></i> +31 0123 4567</p>
+								<p><i class="fas fa-envelope"></i> info@bit.io</p>
+								<p><i class="fab fa-telegram-plane"></i> Join us on Telegram</p>
+							</div>
+							
+						</div>
+						<div class="col-md-6 pos-rel">
+							<div class="touch_sec p-5">
+								<h3>Get in touch</h3>
+								<form action="">
+									<div class="form-group">
+										<input type="text" class="form-control form-control-lg" placeholder="Your name" name="name">
+									</div>
+									<div class="form-group">
+										<input type="email" class="form-control form-control-lg" id="email" placeholder="Enter email" name="email">
+									</div>
+									<div class="form-group">
+									<textarea type="email" class="form-control form-control-lg"  placeholder="Your Message"></textarea>
+									</div>
+									
+									
+									<button type="submit" class="submit-btn">Submit</button>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<footer>
+			<div class="footer-bg pb-5 gap-150 p_tb-15">
+			<div class="container">
+			<div class="d-flex flex-wrap justify-content-between justify-content-end col-reverse">
+				<div class="color-wh"><small>Oats Robotics 2019 &copy All rights reserved</small></div>
+				<div class="social-icons d-flex flex-wrap justify-content-center">
+					<div class="icon_circle"><a href="https://www.facebook.com/oatsvex/"><i class="fab fa-facebook-f"></i></a></div>
+							<!-- <div class="icon_circle"><i class="fab fa-twitter"></i></div>
+							<div class="icon_circle"><i class="fab fa-telegram-plane"></i></div> -->
+							<div class="icon_circle"><a href="https://vexdb.io/organisations/view/Otumoetai_College"><span style="color:#5fa9ff;font-size: 13px;">VexDB</span></a></div>
+							<div class="icon_circle"><a href="https://www.vexrobotics.com/"><img src="img/vex.png"></a></div>
+							<div class="icon_circle"><a href="https://www.kiwibots.co.nz/"><img src="img/kiwibots.png"></a></div>
+					</div>
+			</div>
+				</div>
+			</div>
+		</footer>
+	</body>
+	<script>
+//	var imgArr = document.getElementsByTagName("img");
+//	var len =imgArr.length;
+//	alert('img'+len);
+//	for(var i = 0; i < len; i++){
+//			alert('imgArr'+id);
+//		//imgArr[i].setAttribute('id', 'imgArr'+id);
+//	}
+		var modelId = 'myModal';//$(this).parent().parent().find(".modal").attr('id');
+		var modelImgId = 'myModelImage';//$(this).parent().parent().find(".modal-content").attr('id');
+		
+	$(".image-source").click(function(){
+		// Get the image and insert it inside the modal - use its "alt" text as a caption
+		var imgId = $(this).attr('id');
+		var image = document.getElementById(imgId);
+		
+		// Get the modal
+        var modal = document.getElementById(modelId);
+		var modalImg = document.getElementById(modelImgId);
+		modal.style.display = "block";
+		modalImg.src = image.src;
+	});
+	
+	$(".close").click(function(){
+		var modal = document.getElementById(modelId);
+		modal.style.display = "none";
+	});
+</script>
+	<script>
+		$(document).ready(function(){
+			$(".navigation nav ul li a").click(function(){
+				$(".navigation nav ul li a").removeClass("active");
+				$(this).addClass("active");
+				
+				});
+				$(".hamburger").click(function(){
+                $(this).toggleClass("change");
+                $(".navigation").toggle("slow");
+                
+            });
+			});
+		</script>
+		<script>
+      $(window).on("scroll", function () {
+      if ($(this).scrollTop() > 50) {
+      $("header").addClass("not-transparent");
+      }
+      else {
+      $("header").removeClass("not-transparent");
+      }
+      });
+   </script>
+   
+<!-- <script>
+
+$(document).ready(function(){
+
+  $(".team-img-data").click(function(){
+
+    $(this).addClass("intro");
+	$(this).find(".modal").css({"display": "block", "border": "2px solid red"});
+  });
+});
+
+</script> -->
+
+</html>
